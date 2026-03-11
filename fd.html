@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anime Table</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+body{
+background: linear-gradient(-45deg,#000000,#1a0033,#000428,#004e92);
+background-size:400% 400%;
+animation:bgmove 10s infinite;
+}
+
+@keyframes bgmove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.table-row:hover{
+transform:scale(1.02);
+background:#111827;
+transition:0.3s;
+}
+
+</style>
+
+</head>
+
+<body class="text-white">
+
+
+  <!-- nav -->
+  <section class=" text-white p-6">
+
+<div class="flex flex-col items-center gap-6 lg:flex-row lg:justify-between lg:items-center">
+
+<!-- Logo / Title -->
+
+<div class="text-center lg:text-left">
+
+<h1 class="logo-font text-3xl lg:text-4xl animate-neon">
+Otaku <span class="text-blue-400">Vibes</span>
+</h1>
+
+</div>
+
+<!-- Navbar -->
+
+<nav class="flex flex-wrap justify-center gap-5 text-[15px] font-semibold">
+
+<a href="indext.html" class="nav-link">Home</a>
+
+<a href="anime.html" class="nav-link">Anime List</a>
+<a href="details.html" class="nav-link">Life Lesson</a>
+<a href="ani.html" class="nav-link">Animation</a>
+<a href="fd.html" class="nav-link">Anime Lover</a>
+<a href="move.html" class="nav-link">Movie List</a>
+
+</nav>
+
+</div>
+
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Noto+Sans+JP:wght@900&display=swap');
+
+/* Navbar */
+
+ .nav-link{
+
+position:relative;
+color:#ffffff;
+font-size:1.1rem;
+text-decoration:none;
+transition:0.3s;
+} 
+
+.nav-link:hover{
+color:#f472b6;
+}
+
+.nav-link::after{
+content:'';
+position:absolute;
+width:0%;
+height:3px;
+bottom:-4px;
+left:0;
+background:linear-gradient(90deg,#f472b6,#818cf8,#4dd2ff);
+border-radius:2px;
+transition:0.4s;
+}
+
+.nav-link:hover::after{
+width:100%;
+animation:glow-underline 1s infinite alternate;
+}
+
+@keyframes glow-underline{
+0%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+50%{box-shadow:0 0 10px #f472b6,0 0 20px #4dd2ff;}
+100%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+}
+
+/* Fonts */
+
+.otaku-font{
+font-family:'Bungee',cursive;
+}
+
+/* Neon animation */
+
+@keyframes neon-glow{
+0%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+50%{text-shadow:0 0 15px #f472b6,0 0 30px #f472b6,0 0 60px #db2777;}
+100%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+}
+
+.animate-neon-glow{
+animation:neon-glow 3s ease-in-out infinite alternate;
+}
+
+/* Floating */
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+section h1{
+animation:float 4s ease-in-out infinite;
+}
+
+</style>
+
+
+   <!-- nav -->
+
+<!-- Title -->
+
+<h1 class="text-5xl text-center font-bold py-10">
+
+Anime List Table
+
+</h1>
+
+<!-- Table -->
+
+<div class="p-6 overflow-x-auto">
+
+<table class="w-full text-left border border-gray-700 backdrop-blur-lg">
+
+<thead class="bg-purple-700 text-xl">
+
+<tr>
+
+<th class="p-5">Anime Name</th>
+<th class="p-5">Genre</th>
+<th class="p-5">Rating</th>
+<th class="p-5">Studio / Creator</th>
+
+</tr>
+
+</thead>
+
+<tbody class="bg-black/70">
+
+<tr class="table-row"><td class="p-5">Naruto</td><td class="p-5">Action</td><td class="p-5">9/10</td><td class="p-5">Studio Pierrot</td></tr>
+
+<tr class="table-row"><td class="p-5">Attack on Titan</td><td class="p-5">Dark Fantasy</td><td class="p-5">10/10</td><td class="p-5">MAPPA</td></tr>
+
+<tr class="table-row"><td class="p-5">Demon Slayer</td><td class="p-5">Action</td><td class="p-5">9.5</td><td class="p-5">Ufotable</td></tr>
+
+<tr class="table-row"><td class="p-5">Tokyo Ghoul</td><td class="p-5">Dark Fantasy</td><td class="p-5">8.5</td><td class="p-5">Studio Pierrot</td></tr>
+
+<tr class="table-row"><td class="p-5">Jujutsu Kaisen</td><td class="p-5">Supernatural</td><td class="p-5">9.3</td><td class="p-5">MAPPA</td></tr>
+
+<tr class="table-row"><td class="p-5">One Piece</td><td class="p-5">Adventure</td><td class="p-5">9.8</td><td class="p-5">Toei Animation</td></tr>
+
+<tr class="table-row"><td class="p-5">Bleach</td><td class="p-5">Action</td><td class="p-5">9.2</td><td class="p-5">Studio Pierrot</td></tr>
+
+<tr class="table-row"><td class="p-5">Death Note</td><td class="p-5">Thriller</td><td class="p-5">9.7</td><td class="p-5">Madhouse</td></tr>
+
+<tr class="table-row"><td class="p-5">Fullmetal Alchemist</td><td class="p-5">Adventure</td><td class="p-5">9.6</td><td class="p-5">Bones</td></tr>
+
+<tr class="table-row"><td class="p-5">Dragon Ball</td><td class="p-5">Action</td><td class="p-5">9.4</td><td class="p-5">Toei Animation</td></tr>
+
+<tr class="table-row"><td class="p-5">Black Clover</td><td class="p-5">Fantasy</td><td class="p-5">8.8</td><td class="p-5">Studio Pierrot</td></tr>
+
+<tr class="table-row"><td class="p-5">My Hero Academia</td><td class="p-5">Superhero</td><td class="p-5">9.0</td><td class="p-5">Bones</td></tr>
+
+<tr class="table-row"><td class="p-5">Chainsaw Man</td><td class="p-5">Dark Action</td><td class="p-5">9.1</td><td class="p-5">MAPPA</td></tr>
+
+<tr class="table-row"><td class="p-5">Steins Gate</td><td class="p-5">Sci-Fi</td><td class="p-5">9.6</td><td class="p-5">White Fox</td></tr>
+
+<tr class="table-row"><td class="p-5">Re Zero</td><td class="p-5">Fantasy</td><td class="p-5">9.0</td><td class="p-5">White Fox</td></tr>
+
+<tr class="table-row"><td class="p-5">Sword Art Online</td><td class="p-5">Adventure</td><td class="p-5">8.7</td><td class="p-5">A-1 Pictures</td></tr>
+
+<tr class="table-row"><td class="p-5">Hunter x Hunter</td><td class="p-5">Adventure</td><td class="p-5">9.7</td><td class="p-5">Madhouse</td></tr>
+
+<tr class="table-row"><td class="p-5">Code Geass</td><td class="p-5">Mecha</td><td class="p-5">9.5</td><td class="p-5">Sunrise</td></tr>
+
+<tr class="table-row"><td class="p-5">Mob Psycho</td><td class="p-5">Action Comedy</td><td class="p-5">9.2</td><td class="p-5">Bones</td></tr>
+
+<tr class="table-row"><td class="p-5">Vinland Saga</td><td class="p-5">Historical</td><td class="p-5">9.4</td><td class="p-5">MAPPA</td></tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<main class="p-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      <!-- Example Card Template -->
+      <div class="anime-card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1 gradient-text">Naruto Shippuden</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="anime-card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1 gradient-text">One Piece</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.3/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="anime-card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1 gradient-text">My Hero Academia</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Superhero</p>
+        <p class="text-gray-400 text-sm">Rating: 9.1/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="anime-card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1 gradient-text">Solo Leveling</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <!-- এখানে একইভাবে বাকী সব নামগুলো add করতে হবে -->
+      <!-- যেমনঃ Kaiju No 8, Spy x Family, Black Clover, Delicious in Dungeon, etc. -->
+      
+    </div>
+  </main>
+</body>
+</html>

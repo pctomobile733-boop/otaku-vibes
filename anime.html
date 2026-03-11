@@ -1,0 +1,2187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Anime Grid</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #000000);
+      background-size: 400% 400%;
+      animation: bgmove 15s ease infinite;
+      color: white;
+    }
+
+    @keyframes bgmove {
+      0% {
+        background-position: 0% 50%
+      }
+
+      50% {
+        background-position: 100% 50%
+      }
+
+      100% {
+        background-position: 0% 50%
+      }
+    }
+
+    /* Card hover animation */
+    .card {
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #ff00ff;
+    }
+  </style>
+</head>
+
+<body class="font-sans">
+
+  <!-- Navbar -->
+  <!-- nav -->
+ <section class=" text-white p-6">
+
+<div class="flex flex-col items-center gap-6 lg:flex-row lg:justify-between lg:items-center">
+
+<!-- Logo / Title -->
+
+<div class="text-center lg:text-left">
+
+<h1 class="logo-font text-3xl lg:text-4xl animate-neon">
+Otaku <span class="text-blue-400">Vibes</span>
+</h1>
+
+</div>
+
+<!-- Navbar -->
+
+<nav class="flex flex-wrap justify-center gap-5 text-[15px] font-semibold">
+
+<a href="indext.html" class="nav-link">Home</a>
+<a href="anime.html" class="nav-link">Anime List</a>
+<a href="details.html" class="nav-link">Life Lesson</a>
+<a href="ani.html" class="nav-link">Animation</a>
+<a href="fd.html" class="nav-link">Anime Lover</a>
+<a href="move.html" class="nav-link">Movie List</a>
+
+</nav>
+
+</div>
+
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Noto+Sans+JP:wght@900&display=swap');
+
+/* Navbar */
+
+ .nav-link{
+
+position:relative;
+color:#ffffff;
+font-size:1.1rem;
+text-decoration:none;
+transition:0.3s;
+} 
+
+.nav-link:hover{
+color:#f472b6;
+}
+
+.nav-link::after{
+content:'';
+position:absolute;
+width:0%;
+height:3px;
+bottom:-4px;
+left:0;
+background:linear-gradient(90deg,#f472b6,#818cf8,#4dd2ff);
+border-radius:2px;
+transition:0.4s;
+}
+
+.nav-link:hover::after{
+width:100%;
+animation:glow-underline 1s infinite alternate;
+}
+
+@keyframes glow-underline{
+0%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+50%{box-shadow:0 0 10px #f472b6,0 0 20px #4dd2ff;}
+100%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+}
+
+/* Fonts */
+
+.otaku-font{
+font-family:'Bungee',cursive;
+}
+
+/* Neon animation */
+
+@keyframes neon-glow{
+0%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+50%{text-shadow:0 0 15px #f472b6,0 0 30px #f472b6,0 0 60px #db2777;}
+100%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+}
+
+.animate-neon-glow{
+animation:neon-glow 3s ease-in-out infinite alternate;
+}
+
+/* Floating */
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+section h1{
+animation:float 4s ease-in-out infinite;
+}
+
+</style>
+
+
+  <!-- nav -->
+
+
+
+  <!-- 300+ -->
+  <section class="relative flex flex-col items-center justify-center px-6 py-12 bg-transparent overflow-hidden">
+    <!-- Section Heading -->
+    <h2 class="otaku-font text-4xl md:text-6xl text-white mb-8 animate-neon-glow text-center">
+      500+ Anime List In hindi dubbe
+    </h2>
+
+    <!-- Anime Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 w-full max-w-6xl">
+
+      <!-- Anime Item Example -->
+      <div
+        class="anime-box p-4 rounded-xl bg-gray-800/50 hover:bg-gray-700 transition-all duration-300 cursor-pointer animate-float">
+        <h3 class="text-lg md:text-xl text-white font-bold mb-1">Naruto Shippuden</h3>
+        <p class="text-sm text-blue-400">Genre: Action / Adventure</p>
+        <p class="text-sm text-pink-400">Rating: 9/10</p>
+      </div>
+
+      <div
+        class="anime-box p-4 rounded-xl bg-gray-800/50 hover:bg-gray-700 transition-all duration-300 cursor-pointer animate-float">
+        <h3 class="text-lg md:text-xl text-white font-bold mb-1">My Hero Academia</h3>
+        <p class="text-sm text-blue-400">Genre: Action / School</p>
+        <p class="text-sm text-pink-400">Rating: 8.5/10</p>
+      </div>
+
+      <div
+        class="anime-box p-4 rounded-xl bg-gray-800/50 hover:bg-gray-700 transition-all duration-300 cursor-pointer animate-float">
+        <h3 class="text-lg md:text-xl text-white font-bold mb-1">Solo Leveling</h3>
+        <p class="text-sm text-blue-400">Genre: Action / Fantasy</p>
+        <p class="text-sm text-pink-400">Rating: 9.2/10</p>
+      </div>
+
+      <div
+        class="anime-box p-4 rounded-xl bg-gray-800/50 hover:bg-gray-700 transition-all duration-300 cursor-pointer animate-float">
+        <h3 class="text-lg md:text-xl text-white font-bold mb-1">Spy x Family</h3>
+        <p class="text-sm text-blue-400">Genre: Action / Comedy</p>
+        <p class="text-sm text-pink-400">Rating: 8.8/10</p>
+      </div>
+
+      <!-- Add more anime boxes here... -->
+    </div>
+  </section>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
+    .otaku-font {
+      font-family: 'Bungee', cursive;
+    }
+
+    /* Neon Glow Animation for Heading */
+    @keyframes neon-glow {
+
+      0%,
+      100% {
+        text-shadow: 0 0 10px #4dd2ff, 0 0 20px #818cf8;
+        color: #ffffff;
+      }
+
+      50% {
+        text-shadow: 0 0 20px #f472b6, 0 0 40px #db2777;
+        color: #f0f0f0;
+      }
+    }
+
+    .animate-neon-glow {
+      animation: neon-glow 3s ease-in-out infinite alternate;
+    }
+
+    /* Floating Animation for Boxes */
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* Hover sparkle effect */
+    .anime-box:hover {
+      box-shadow: 0 0 15px #f472b6, 0 0 25px #818cf8;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 768px) {
+      .anime-box h3 {
+        font-size: 1rem;
+      }
+
+      .anime-box p {
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+  <!-- 300+ -->
+
+  <!-- Anime Grid -->
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <!-- Example Box -->
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Naruto</h3>
+        <p class="text-gray-300 text-sm">Genre: Action</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">One Piece</h3>
+        <p class="text-gray-300 text-sm">Genre: Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Bleach</h3>
+        <p class="text-gray-300 text-sm">Genre: Supernatural</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Demon Slayer</h3>
+        <p class="text-gray-300 text-sm">Genre: Action</p>
+        <p class="text-gray-400 text-sm">Rating: 9.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <!-- Copy paste the above 4 cards 30 times to get 120 boxes -->
+
+    </div>
+  </section>
+
+  <!-- next -->
+  <!-- <section class="text-center py-12">
+  <h1 class="text-5xl font-bold mb-4 animate-bounce">Huge Anime Grid</h1>
+  <p class="text-gray-300 text-xl">4 Boxes per row, 30+ rows. Add your anime names inside cards.</p>
+</section> -->
+
+  <!-- Anime Grid -->
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <!-- Placeholder Cards - copy paste these for all your anime -->
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Frieben Beyond Journey</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Wrong Way To use Delicious in Dungeon</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Spy x Family</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Solo Leveling</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <!-- 2 section -->
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">7000's Bizarre Adventure</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Classroom of The Elite</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Nob Physco 100</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Blood fo Zeus 6:3</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Kaguya-sama Love is</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">GOBLIN SLAYER 1</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Parry Everything</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Ghost in the Shell</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Paradox Live The Animation</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">yaiba: Samurdi Legend</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Dr.stone season: 3</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Live Been KILLING</h3>
+        <p class="text-gray-300 text-sm">Genre: ---</p>
+        <p class="text-gray-400 text-sm">Rating: ---</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <!-- Copy paste and continue for all other anime names -->
+    </div>
+  </section>
+  <!-- jiscjwin -->
+
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Gachiakuta</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Sci-Fi</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Kaiju No 8 Season 2</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Dan Da Dan Season: 2</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">My Dress-Up Darling: 2</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Renta - a Girlfriend Season: 4</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">A Couple of EveKoos: 2</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Drama</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Elevatess 5</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">New Sard</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!--  -->
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Fine Fonce Season 3</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Wind Breaker Sea 2</h3>
+        <p class="text-gray-300 text-sm">Genre: Sports, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Black Butler Emerald</h3>
+        <p class="text-gray-300 text-sm">Genre: Supernatural, Mystery</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Bye Bye Season 2</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Slice of Life</p>
+        <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Apothecary Diaries</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Historical</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Gorilla God's Go</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The ShiunJi Family</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Onee Upon a Witch's</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Romance</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Catch Me At the</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">I Left My A-Rank Party</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Let This Grieving Soul</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Drama</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Overlord</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+    </div>
+  </section>
+  <!--  -->
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Solo Leveling Season 2</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Dr.Stone</h3>
+        <p class="text-gray-300 text-sm">Genre: Adventure, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">as a reincarnatrd</h3>
+        <p class="text-gray-300 text-sm">Genre: Sci-Fi, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Apothecary Diaries</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Historical</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">metallic rouge</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Historical</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Toilet-Bound Hanako-kun</h3>
+        <p class="text-gray-300 text-sm">Genre: Supernatural, Mystery</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Zenshu </h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">I'm Getting Married to a Possibly</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">possibly The Greatest</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Red Rangen Becomes Ameku</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">M.D. doctor Detecci</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Medical</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">My Happy Marriage Sea:2</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Drama</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Sakamoto Days</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Ranma 1/2 Remake 10</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Romance</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">VTuber Legend: How I We</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Elusive Samurai</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Historical</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+    </div>
+  </section <!-- moskfj4utngf35ugjreiwjkoi -->
+
+
+
+
+
+
+
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">I'll Become a Villainess</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Demon Lord Retry! RS2</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">365 Days to the Wedding</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Drama</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Good Bye Dragon Life!</h3>
+        <p class="text-gray-300 text-sm">Genre: Adventure, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Rurouni Kenshi - Kyoto </h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Historical</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Trillion Game</h3>
+        <p class="text-gray-300 text-sm">Genre: Adventure, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Youare ms servant</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Romance</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1"> Nina The Stabby Bride</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Shangri-La Frontier no Dan</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Dan Da Dan</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Blue Lock</h3>
+        <p class="text-gray-300 text-sm">Genre: Sports, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Tying the Knot With An</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+
+    </div>
+  </section>
+  <!--  -->
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Strongest Magician</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Alya Sometimes Hides</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Romance</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Twilight Out of Focus</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Drama</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1"> Days With My Stepsister</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Quality Assurance in Another</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Tower of God</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Wistoria Wand and Sword</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">No Longer Allowed Another</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Drama</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Bye Bye Earth in Hindi</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Sci-Fi</p>
+        <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Makeine too many</h3>
+        <p class="text-gray-300 text-sm">Genre: Sci-Fi, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Why does nobody reme</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Slice of Life</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">magic maker how to</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+
+    </div>
+  </section>
+
+
+
+
+
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">A Salad Bowl of Eccent</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Kaiju No 8</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">mashle magic and</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">My Hero Academia</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Superhero</p>
+        <p class="text-gray-400 text-sm">Rating: 9.1/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">I Was Reincarnated</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Gods Game</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Bartender</h3>
+        <p class="text-gray-300 text-sm">Genre: Slice of Life, Drama</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">A Condition Called Wind Breaker</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">An Archdemon's Dilemma</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Vampire Dormitory</h3>
+        <p class="text-gray-300 text-sm">Genre: Supernatural, Romance</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Black Clover</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Delicious in Dungeon</h3>
+        <p class="text-gray-300 text-sm">Genre: Adventure, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Frieben Beyond Journey</h3>
+        <p class="text-gray-300 text-sm">Genre: Adventure, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Wrong Way To Use Delicious in Dungeon</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Spy x Family</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.1/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Solo Leveling</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Buechigiri</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Strongest Tank's</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Daily Life of Mashle: Magic and Muscle</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Shangri-La Frontier</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Hokkaido Gals Are Super</h3>
+        <p class="text-gray-300 text-sm">Genre: Slice of Life, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Log Horizon</h3>
+        <p class="text-gray-300 text-sm">Genre: Adventure, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Villainess Level 99</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The apothecary diary</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Detective Conan</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Detective</p>
+        <p class="text-gray-400 text-sm">Rating: 9.1/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Hunter x Hunter</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 9.3/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Weakest Tamer</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The Many Sides of Voice Actor</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Slice of Life</p>
+        <p class="text-gray-400 text-sm">Rating: 8.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Viral Hit</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, School</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Junji Ito Collection</h3>
+        <p class="text-gray-300 text-sm">Genre: Horror, Supernatural</p>
+        <p class="text-gray-400 text-sm">Rating: 8.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Assassination Classroom</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Horimiya</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Slice of Life</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Blue Lock</h3>
+        <p class="text-gray-300 text-sm">Genre: Sports</p>
+        <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Haikyuu</h3>
+        <p class="text-gray-300 text-sm">Genre: Sports, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Tsukimichi</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">That Time I Got Reincarnated</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Isekai</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">True beauty</h3>
+        <p class="text-gray-300 text-sm">Genre: romonce, </p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Mushoku tensei</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Isekai</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">banished from the heros</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Isekai</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Fairy Tail</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Sword Art Online</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Campfire Cooking in Another World</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Welcome to Demon School</h3>
+        <p class="text-gray-300 text-sm">Genre: Comedy, Supernatural</p>
+        <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">My Happy Marriage</h3>
+        <p class="text-gray-300 text-sm">Genre: Romance, Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 8.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">The World's Finest Assassin</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Isekai</p>
+        <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Dead Mount Death Play</h3>
+        <p class="text-gray-300 text-sm">Genre: Supernatural, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Berserk of gluttony</h3>
+        <p class="text-gray-300 text-sm">Genre: Supernatural, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Castlevain nocturn</h3>
+        <p class="text-gray-300 text-sm">Genre: Supernatural, Action</p>
+        <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="p-8">
+    <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+      
+      
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Leviathan</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Sci-Fi</p>
+        <p class="text-gray-400 text-sm">Rating: 8.0/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Lord of the Mysteries</h3>
+        <p class="text-gray-300 text-sm">Genre: Mystery, Supernatural</p>
+        <p class="text-gray-400 text-sm">Rating: 9.1/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Even Given the Worthless</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy</p>
+        <p class="text-gray-400 text-sm">Rating: 7.6/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold">Radiant</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <a href="details.html" class="text-pink-400 text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold">Demon Slayer</h3>
+        <p class="text-gray-300 text-sm">Genre: Action, Supernatural</p>
+        <a href="details.html" class="text-pink-400 text-sm">View Details</a>
+      </div>
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold">Akebi’s Sailor Uniform</h3>
+        <p class="text-gray-300 text-sm">Genre: Slice of Life</p>
+        <a href="details.html" class="text-pink-400 text-sm">View Details</a>
+      </div>
+
+
+       <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">my unique skill </h3>
+        <p class="text-gray-300 text-sm">Genre: Isekai, Comedy</p>
+        <p class="text-gray-400 text-sm">Rating: 7.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+
+      <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">kamikatsu working</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 7.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">V…
+      </div>
+
+
+
+
+
+  </section>
+
+
+
+
+
+
+
+
+
+<section class="p-8">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+    <!-- Card -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">ReLIFE</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, School</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Fire Force</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Supernatural</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The Ancient Magus Bride</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Romance</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.4/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Darling in the Franxx</h3>
+      <p class="text-gray-300 text-sm">Genre: Mecha, Romance</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.9/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">A Couple of Cuckoos</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.5/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The Case Study of Vanitas</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Mystery</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Tokyo 24th Ward</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Sci-Fi</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.1/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Miss Kuroitsu</h3>
+      <p class="text-gray-300 text-sm">Genre: Comedy, Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Trapped in a Dating Sim</h3>
+      <p class="text-gray-300 text-sm">Genre: Isekai, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.8/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Aoashi</h3>
+      <p class="text-gray-300 text-sm">Genre: Sports</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Summertime Rendering</h3>
+      <p class="text-gray-300 text-sm">Genre: Mystery, Thriller</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 9.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Akudama Drive</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Sci-Fi</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Why Raeliana Ended Up at the Duke’s</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.9/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Lookism</h3>
+      <p class="text-gray-300 text-sm">Genre: Drama, School</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.7/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+<div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Vinland saga</h3>
+        <p class="text-gray-300 text-sm">Genre: ?</p>
+        <p class="text-gray-400 text-sm">Rating: 7.5/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+      </div>
+
+      
+  </div>
+</section>
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="p-8">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+    <!-- Card -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">ReLIFE</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, School</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    
+<div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">My one hit kill sister</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 7.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+
+      </div>
+
+  
+<div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">My Dress-Up Darling</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+    
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Toilet-Bound Hanako-kun</h3>
+      <p class="text-gray-300 text-sm">Genre: Supernatural, Mystery</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Naruto</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Adventure</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.4/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Ao Ashi</h3>
+      <p class="text-gray-300 text-sm">Genre: Sports</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The Great Cleric</h3>
+      <p class="text-gray-300 text-sm">Genre: Isekai, Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.5/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Jujutsu Kaisen</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Supernatural</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.8/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Chainsaw Man</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Dark Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.7/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Baki Hanma</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Martial Arts</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.8/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Zom 100: Bucket List of the Dead</h3>
+      <p class="text-gray-300 text-sm">Genre: Comedy, Horror</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.9/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Rurouni Kenshin</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Samurai</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.1/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Black Rock Shooter</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.2/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Mobile Suit Gundam: The Witch from Mercury</h3>
+      <p class="text-gray-300 text-sm">Genre: Mecha, Sci-Fi</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Detective Conan: Zero's Tea Time</h3>
+      <p class="text-gray-300 text-sm">Genre: Mystery</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.6/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The Detective Is Already Dead</h3>
+      <p class="text-gray-300 text-sm">Genre: Mystery, Romance</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 6.9/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+
+
+    
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="p-8">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Spy x Family</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.7/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Tokyo Revengers</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Drama</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The Maid I Hired Recently Is Mysterious</h3>
+      <p class="text-gray-300 text-sm">Genre: Comedy, Romance</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.8/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Code Geass: Lelouch of the Rebellion</h3>
+      <p class="text-gray-300 text-sm">Genre: Mecha, Drama</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 9.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">My Hero Academia</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Superhero</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.6/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Handyman Saitou in Another World</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.9/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">She Professed Herself Pupil of the Wise Man</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Isekai</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.1/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Valkyria Chronicles</h3>
+      <p class="text-gray-300 text-sm">Genre: Military, Strategy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.7/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Guin Saga</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.6/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 10 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">One Punch Man</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 11 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Castlevania: Nocturne</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Supernatural</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 12 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">I’m in Love with the Villainess</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.8/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    
+  </div>
+</section>
+
+
+
+
+
+
+<section class="p-8">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+    <!-- Card 1 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">I Shall Survive Using Potions</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.8/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Onimusha</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Historical</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.6/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">BLUE EYE Samurai</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Samurai</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Ronja the Robber's Daughter</h3>
+      <p class="text-gray-300 text-sm">Genre: Adventure, Family</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Akuma Kuu</h3>
+      <p class="text-gray-300 text-sm">Genre: Dark Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.7/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">My Daemon</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.9/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Castlevania: Nocturne</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Supernatural</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Log Horizon</h3>
+      <p class="text-gray-300 text-sm">Genre: Isekai, Adventure</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Tomo-chan is a Girl</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.5/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 10 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">I Got a Cheat Skill in Another World</h3>
+      <p class="text-gray-300 text-sm">Genre: Isekai, Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.8/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 11 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">More Than a Married Couple, But Hot</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.6/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 12 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">My Love Story With Yama-kun at Lv 999</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.7/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 13 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The Angel Next Door Spoils Me Rotten</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Slice of Life</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    
+   
+    <!-- Card 14 -->
+     <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Buddy Daddies</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+
+
+    <!-- Card 13 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Shangri-La Frontier</h3>
+      <p class="text-gray-300 text-sm">Genre: Adventure, Fantasy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+      </div>
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">Detective Conan</h3>
+      <p class="text-gray-300 text-sm">Genre: Mystery, Detective</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 8.6/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+        <h3 class="text-xl font-bold mb-1">Fier force</h3>
+        <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+        <p class="text-gray-400 text-sm">Rating: 7.8/10</p>
+        <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+
+      </div>
+
+
+
+
+
+      <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The iceblade sorcerer</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.6/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+    <!-- Card 12 -->
+    <div class="bg-black/60 p-5 rounded-3xl backdrop-blur-lg hover:scale-105 transition duration-500 shadow-xl">
+      <h3 class="text-lg font-bold">The reincarnation of the </h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">⭐ Rating: 7.7/10</p>
+      <a href="details.html" class="text-pink-400 text-sm hover:underline">View Details</a>
+    </div>
+
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">A Gatherer's Adventure in Isekai</h3>
+      <p class="text-gray-300 text-sm">Genre: Isekai, Fantasy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>`
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="p-8">
+  <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">A Wild Last Boss Appeared</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Isekai</p>
+      <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Let's Play</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">May I Ask for One Final Thing</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Action</p>
+      <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Tojima Wants to Be a Kamen Rider</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Comedy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Mechanical Marie</h3>
+      <p class="text-gray-300 text-sm">Genre: Sci-Fi, Romance</p>
+      <p class="text-gray-400 text-sm">Rating: 8.1/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Gachiakuta</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Dark Fantasy</p>
+      <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">My Status as an Assassin</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Isekai</p>
+      <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Tatsuki Fujimoto Stories</h3>
+      <p class="text-gray-300 text-sm">Genre: Drama, Supernatural</p>
+      <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+   
+
+  </div>
+</section>
+
+
+
+
+
+
+<section class="p-8">
+  <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+     <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Reborn to Master the Blade</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+      <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Sentenced to Be a Hero</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Fantasy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Hana-Kimi</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, School</p>
+      <p class="text-gray-400 text-sm">Rating: 8.1/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Kunon the Sorcerer Can See</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Magic</p>
+      <p class="text-gray-400 text-sm">Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">There Was a Cute Girl in the Hero's Party</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Comedy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">An Adventurer's Daily Grind at Age 29</h3>
+      <p class="text-gray-300 text-sm">Genre: Adventure, Slice of Life</p>
+      <p class="text-gray-400 text-sm">Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Roll Over and Die</h3>
+      <p class="text-gray-300 text-sm">Genre: Dark Fantasy, Action</p>
+      <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Dark Moon: The Blood Altar</h3>
+      <p class="text-gray-300 text-sm">Genre: Supernatural, Fantasy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Trigun Stargaze</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Sci-Fi</p>
+      <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">A Misanthrope Teaches a Class for Demi-Humans</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, School</p>
+      <p class="text-gray-400 text-sm">Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">You and I Are Polar Opposites</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Comedy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">My Clueless First Friend</h3>
+      <p class="text-gray-300 text-sm">Genre: School, Comedy</p>
+      <p class="text-gray-400 text-sm">Rating: 8.1/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Your Lie in April</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Drama</p>
+      <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">BOFURI: I Don't Want to Get Hurt</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Game</p>
+      <p class="text-gray-400 text-sm">Rating: 8.7/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Cells at Work</h3>
+      <p class="text-gray-300 text-sm">Genre: Comedy, Educational</p>
+      <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Suicide Squad Isekai</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Isekai</p>
+      <p class="text-gray-400 text-sm">Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<section class="p-8">
+  <div class="grid sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px]">
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">MF Ghost</h3>
+      <p class="text-gray-300 text-sm">Genre: Racing, Sports</p>
+      <p class="text-gray-400 text-sm">Rating: 8.4/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Tokyo Ghoul</h3>
+      <p class="text-gray-300 text-sm">Genre: Dark Fantasy, Action</p>
+      <p class="text-gray-400 text-sm">Rating: 8.9/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Yuri on Ice</h3>
+      <p class="text-gray-300 text-sm">Genre: Sports, Drama</p>
+      <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">SK8 the Infinity</h3>
+      <p class="text-gray-300 text-sm">Genre: Sports, Action</p>
+      <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Easygoing Territory Defense</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Isekai</p>
+      <p class="text-gray-400 text-sm">Rating: 8.1/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">I'm Standing on a Million Lives</h3>
+      <p class="text-gray-300 text-sm">Genre: Isekai, Adventure</p>
+      <p class="text-gray-400 text-sm">Rating: 8.2/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">To Be Hero X</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Superhero</p>
+      <p class="text-gray-400 text-sm">Rating: 8.0/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Jack of All Trades, Party of None</h3>
+      <p class="text-gray-300 text-sm">Genre: Fantasy, Adventure</p>
+      <p class="text-gray-400 text-sm">Rating: 8.3/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Terror in Resonance</h3>
+      <p class="text-gray-300 text-sm">Genre: Psychological, Thriller</p>
+      <p class="text-gray-400 text-sm">Rating: 9.0/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">My Hero Academia: Vigilantes</h3>
+      <p class="text-gray-300 text-sm">Genre: Action, Superhero</p>
+      <p class="text-gray-400 text-sm">Rating: 8.6/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Your Lie in April</h3>
+      <p class="text-gray-300 text-sm">Genre: Romance, Drama</p>
+      <p class="text-gray-400 text-sm">Rating: 9.2/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+    <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Cells at Work</h3>
+      <p class="text-gray-300 text-sm">Genre: Comedy, Educational</p>
+      <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+     <div class="card bg-black/50 p-6 rounded-3xl backdrop-blur-lg">
+      <h3 class="text-xl font-bold mb-1">Gintama</h3>
+      <p class="text-gray-300 text-sm">Genre: Comedy, action</p>
+      <p class="text-gray-400 text-sm">Rating: 8.5/10</p>
+      <a href="details.html" class="text-pink-400 mt-2 inline-block text-sm">View Details</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anime Animation World</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+/* background animation */
+
+body{
+background: linear-gradient(-45deg,#0f0c29,#302b63,#24243e,#000000);
+background-size:400% 400%;
+animation:gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+/* floating animation */
+
+@keyframes float{
+0%{transform:translateY(0px)}
+50%{transform:translateY(-20px)}
+100%{transform:translateY(0px)}
+}
+
+.float{
+animation:float 4s ease-in-out infinite;
+}
+
+/* glow animation */
+
+.glow:hover{
+box-shadow:0 0 30px #ff00ff;
+transform:scale(1.05);
+transition:0.4s;
+}
+
+/* text animation */
+
+@keyframes glowtext{
+0%{text-shadow:0 0 5px #fff}
+50%{text-shadow:0 0 25px #ff00ff}
+100%{text-shadow:0 0 5px #fff}
+}
+
+.textglow{
+animation:glowtext 3s infinite;
+}
+
+</style>
+
+</head>
+
+<body class="text-white">
+
+<!-- Navbar -->
+
+<!-- nav -->
+ <section class=" text-white p-6">
+
+<div class="flex flex-col items-center gap-6 lg:flex-row lg:justify-between lg:items-center">
+
+<!-- Logo / Title -->
+
+<div class="text-center lg:text-left">
+
+<h1 class="logo-font text-3xl lg:text-4xl animate-neon">
+Otaku <span class="text-blue-400">Vibes</span>
+</h1>
+
+</div>
+
+<!-- Navbar -->
+
+<nav class="flex flex-wrap justify-center gap-5 text-[15px] font-semibold">
+
+<a href="indext.htmly?si=cmnFJRez-7zZsveK" class="nav-link">Home</a>
+<a href="anime.html" class="nav-link">Anime List</a>
+<a href="details.html" class="nav-link">Life Lesson</a>
+<a href="ani.html" class="nav-link">Animation</a>
+<a href="fd.html" class="nav-link">Anime Lover</a>
+<a href="move.html" class="nav-link">Movie List</a>
+
+</nav>
+
+</div>
+
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Noto+Sans+JP:wght@900&display=swap');
+
+/* Navbar */
+
+ .nav-link{
+
+position:relative;
+color:#ffffff;
+font-size:1.1rem;
+text-decoration:none;
+transition:0.3s;
+} 
+
+.nav-link:hover{
+color:#f472b6;
+}
+
+.nav-link::after{
+content:'';
+position:absolute;
+width:0%;
+height:3px;
+bottom:-4px;
+left:0;
+background:linear-gradient(90deg,#f472b6,#818cf8,#4dd2ff);
+border-radius:2px;
+transition:0.4s;
+}
+
+.nav-link:hover::after{
+width:100%;
+animation:glow-underline 1s infinite alternate;
+}
+
+@keyframes glow-underline{
+0%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+50%{box-shadow:0 0 10px #f472b6,0 0 20px #4dd2ff;}
+100%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+}
+
+/* Fonts */
+
+.otaku-font{
+font-family:'Bungee',cursive;
+}
+
+/* Neon animation */
+
+@keyframes neon-glow{
+0%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+50%{text-shadow:0 0 15px #f472b6,0 0 30px #f472b6,0 0 60px #db2777;}
+100%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+}
+
+.animate-neon-glow{
+animation:neon-glow 3s ease-in-out infinite alternate;
+}
+
+/* Floating */
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+section h1{
+animation:float 4s ease-in-out infinite;
+}
+
+</style>
+
+
+   <!-- nav -->
+
+<!-- Hero Section -->
+
+<section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+
+<h1 class="text-6xl md:text-7xl font-bold mb-8 textglow">
+
+Anime Animation Universe
+
+</h1>
+
+<p class="max-w-2xl text-gray-300 text-xl mb-10">
+
+A beautiful animated website for anime lovers.
+Enjoy smooth animations, glowing effects and floating UI.
+
+</p>
+
+<button class="bg-pink-600 hover:bg-pink-700 px-10 py-4 rounded-full text-lg glow">
+
+Explore Now
+
+</button>
+
+</section>
+
+<!-- Animated Cards -->
+
+<section class="grid md:grid-cols-3 gap-10 p-12">
+
+<div class="float glow bg-white/10 p-10 rounded-2xl backdrop-blur-lg">
+
+<h2 class="text-2xl mb-4">Action Anime</h2>
+
+<p>
+
+Fast paced fights and epic battles.
+
+</p>
+
+</div>
+
+<div class="float glow bg-white/10 p-10 rounded-2xl backdrop-blur-lg">
+
+<h2 class="text-2xl mb-4">Romance Anime</h2>
+
+<p>
+
+Beautiful love stories and emotional journeys.
+
+</p>
+
+</div>
+
+<div class="float glow bg-white/10 p-10 rounded-2xl backdrop-blur-lg">
+
+<h2 class="text-2xl mb-4">Fantasy Anime</h2>
+
+<p>
+
+Magic worlds and powerful heroes.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Animated Gallery -->
+
+<section class="p-12">
+
+<h1 class="text-5xl text-center mb-10 textglow">
+
+Anime Gallery
+
+</h1>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<img class="rounded-xl glow float"
+src="WhatsApp Image 2026-03-09 at 12.31.29 AM.jpeg">
+
+<img class="rounded-xl glow float"
+src="WhatsApp Image 2026-03-09 at 12.27.51 AM.jpeg">
+
+<img class="rounded-xl glow float"
+src="WhatsApp Image 2026-03-09 at 12.33.12 AM.jpeg">
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="text-center p-10 text-gray-400">
+
+<p>Anime Animation Website • TailwindCSS</p>
+
+</footer>
+
+
+</body>
+</html>

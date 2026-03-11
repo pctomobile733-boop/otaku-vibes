@@ -1,0 +1,41 @@
+  /* otaku vibes */
+  .otaku{
+    color: white;
+  }
+
+    .otaku:hover {
+      color: #f472b6;
+    }
+
+    .otaku::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 3px;
+      bottom: -4px;
+      left: 0;
+      background: linear-gradient(90deg, #f472b6, #818cf8, #4dd2ff);
+      border-radius: 2px;
+      transition: 0.4s;
+    }
+
+    .otaku:hover::after {
+      width: 100%;
+      animation: otaku 1s infinite alternate;
+    }
+
+    @keyframes otaku {
+      0% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+
+      50% {
+        box-shadow: 0 0 10px #f472b6, 0 0 20px #4dd2ff;
+      }
+
+      100% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+    }
+
+    /* otaku vibes*/

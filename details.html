@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Details</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body {
+  background: linear-gradient(-45deg,#1a1a2e,#162447,#1f4068,#e43f5a);
+  background-size: 400% 400%;
+  animation: bgmove 15s ease infinite;
+  color: white;
+}
+@keyframes bgmove {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* Card animation */
+.card {
+  transition: transform 0.5s, box-shadow 0.5s;
+}
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 0 40px #ff00ff;
+}
+</style>
+</head>
+<body class="font-sans">
+
+<!-- Navbar -->
+<!-- nav -->
+  <section class=" text-white p-6">
+
+<div class="flex flex-col items-center gap-6 lg:flex-row lg:justify-between lg:items-center">
+
+<!-- Logo / Title -->
+
+<div class="text-center lg:text-left">
+
+<h1 class="logo-font text-3xl lg:text-4xl animate-neon">
+Otaku <span class="text-blue-400">Vibes</span>
+</h1>
+
+</div>
+
+<!-- Navbar -->
+
+<nav class="flex flex-wrap justify-center gap-5 text-[15px] font-semibold">
+
+<a href="indext.html" class="nav-link">Home</a>
+<a href="anime.html" class="nav-link">Anime List</a>
+<a href="details.html" class="nav-link">Life Lesson</a>
+<a href="ani.html" class="nav-link">Animation</a>
+<a href="fd.html" class="nav-link">Anime Lover</a>
+<a href="move.html" class="nav-link">Movie List</a>
+
+</nav>
+
+</div>
+
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Noto+Sans+JP:wght@900&display=swap');
+
+/* Navbar */
+
+ .nav-link{
+
+position:relative;
+color:#ffffff;
+font-size:1.1rem;
+text-decoration:none;
+transition:0.3s;
+} 
+
+.nav-link:hover{
+color:#f472b6;
+}
+
+.nav-link::after{
+content:'';
+position:absolute;
+width:0%;
+height:3px;
+bottom:-4px;
+left:0;
+background:linear-gradient(90deg,#f472b6,#818cf8,#4dd2ff);
+border-radius:2px;
+transition:0.4s;
+}
+
+.nav-link:hover::after{
+width:100%;
+animation:glow-underline 1s infinite alternate;
+}
+
+@keyframes glow-underline{
+0%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+50%{box-shadow:0 0 10px #f472b6,0 0 20px #4dd2ff;}
+100%{box-shadow:0 0 5px #f472b6,0 0 10px #818cf8;}
+}
+
+/* Fonts */
+
+.otaku-font{
+font-family:'Bungee',cursive;
+}
+
+/* Neon animation */
+
+@keyframes neon-glow{
+0%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+50%{text-shadow:0 0 15px #f472b6,0 0 30px #f472b6,0 0 60px #db2777;}
+100%{text-shadow:0 0 5px #4dd2ff,0 0 10px #4dd2ff,0 0 20px #818cf8;}
+}
+
+.animate-neon-glow{
+animation:neon-glow 3s ease-in-out infinite alternate;
+}
+
+/* Floating */
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+section h1{
+animation:float 4s ease-in-out infinite;
+}
+
+</style>
+
+
+   <!-- nav -->
+<!-- Title -->
+<section class="text-center py-12">
+  <h1 class="text-5xl font-bold mb-4 animate-bounce">Big Anime Details</h1>
+  <p class="text-gray-300 text-xl">Hover over each card to see animation effects</p>
+</section>
+
+<!-- Anime Cards -->
+<section class="grid md:grid-cols-2 lg:grid-cols-3 gap-10 p-10">
+
+  <div class="card bg-black/50 rounded-3xl p-8 backdrop-blur-lg">
+    <h2 class="text-3xl font-bold mb-4 text-pink-400">Naruto</h2>
+    <p class="mb-2"><strong>Genre:</strong> Action, Adventure</p>
+    <p class="mb-2"><strong>Rating:</strong> 9/10</p>
+    <p class="mb-2"><strong>Studio:</strong> Studio Pierrot</p>
+    <p class="text-gray-300 mt-4">Follow Naruto Uzumaki as he becomes a ninja and strives to become the Hokage of his village while making lifelong friends.</p>
+  </div>
+
+  <div class="card bg-black/50 rounded-3xl p-8 backdrop-blur-lg">
+    <h2 class="text-3xl font-bold mb-4 text-pink-400">One Piece</h2>
+    <p class="mb-2"><strong>Genre:</strong> Adventure, Comedy</p>
+    <p class="mb-2"><strong>Rating:</strong> 9.8/10</p>
+    <p class="mb-2"><strong>Studio:</strong> Toei Animation</p>
+    <p class="text-gray-300 mt-4">Join Monkey D. Luffy and his crew as they search for the ultimate treasure, the One Piece, in a world of pirates and adventure.</p>
+  </div>
+
+  <div class="card bg-black/50 rounded-3xl p-8 backdrop-blur-lg">
+    <h2 class="text-3xl font-bold mb-4 text-pink-400">Bleach</h2>
+    <p class="mb-2"><strong>Genre:</strong> Action, Supernatural</p>
+    <p class="mb-2"><strong>Rating:</strong> 9.2/10</p>
+    <p class="mb-2"><strong>Studio:</strong> Studio Pierrot</p>
+    <p class="text-gray-300 mt-4">Follow Ichigo Kurosaki, a teenager who becomes a Soul Reaper, fighting evil spirits called Hollows while discovering the secrets of the afterlife.</p>
+  </div>
+
+  <div class="card bg-black/50 rounded-3xl p-8 backdrop-blur-lg">
+    <h2 class="text-3xl font-bold mb-4 text-pink-400">Attack on Titan</h2>
+    <p class="mb-2"><strong>Genre:</strong> Dark Fantasy</p>
+    <p class="mb-2"><strong>Rating:</strong> 10/10</p>
+    <p class="mb-2"><strong>Studio:</strong> MAPPA</p>
+    <p class="text-gray-300 mt-4">Humanity fights for survival against giant humanoid Titans, uncovering dark secrets of their world along the way.</p>
+  </div>
+
+  <div class="card bg-black/50 rounded-3xl p-8 backdrop-blur-lg">
+    <h2 class="text-3xl font-bold mb-4 text-pink-400">Demon Slayer</h2>
+    <p class="mb-2"><strong>Genre:</strong> Action, Fantasy</p>
+    <p class="mb-2"><strong>Rating:</strong> 9.5/10</p>
+    <p class="mb-2"><strong>Studio:</strong> Ufotable</p>
+    <p class="text-gray-300 mt-4">Tanjiro Kamado seeks to save his sister from a demon curse and fights powerful demons in breathtaking battles.</p>
+  </div>
+
+  <div class="card bg-black/50 rounded-3xl p-8 backdrop-blur-lg">
+    <h2 class="text-3xl font-bold mb-4 text-pink-400">Jujutsu Kaisen</h2>
+    <p class="mb-2"><strong>Genre:</strong> Supernatural, Action</p>
+    <p class="mb-2"><strong>Rating:</strong> 9.3/10</p>
+    <p class="mb-2"><strong>Studio:</strong> MAPPA</p>
+    <p class="text-gray-300 mt-4">Yuji Itadori joins a school of sorcerers to battle curses while uncovering his own immense power.</p>
+  </div>
+
+</section>
+
+
+
+
+
+
+
+<style>
+.fade-up{
+opacity:0;
+transform:translateY(40px);
+animation:fadeUp 1.5s forwards;
+}
+
+@keyframes fadeUp{
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+
+</head>
+
+<body class="bg-black text-white">
+
+<!-- Title -->
+<section class="text-center py-16">
+<h1 class="text-4xl md:text-6xl font-bold text-orange-400 fade-up">
+Anime Lessons | এনিমে আমাদের কি শিক্ষা দেয়
+</h1>
+<p class="mt-4 text-gray-300 fade-up">
+Life lessons from famous anime series
+</p>
+</section>
+
+<!-- Naruto -->
+<section class="py-16 px-6 md:px-20 fade-up">
+<div class="bg-gray-900 p-8 rounded-2xl shadow-xl hover:scale-105 transition">
+
+<h2 class="text-3xl text-yellow-400 font-bold mb-4">
+Naruto
+</h2>
+
+<p class="text-lg">
+<b>বাংলা:</b> Naruto আমাদের শেখায় কখনো হাল ছেড়ে না দিতে। যত কষ্টই আসুক,
+নিজের স্বপ্নের জন্য লড়াই করতে হবে।
+</p>
+
+<p class="mt-3 text-gray-300">
+<b>English:</b> Naruto teaches us to never give up on our dreams,
+no matter how difficult life becomes.
+</p>
+
+</div>
+</section>
+
+<!-- Attack on Titan -->
+<section class="py-16 px-6 md:px-20 fade-up">
+<div class="bg-gray-900 p-8 rounded-2xl shadow-xl hover:scale-105 transition">
+
+<h2 class="text-3xl text-red-400 font-bold mb-4">
+Attack on Titan
+</h2>
+
+<p class="text-lg">
+<b>বাংলা:</b> Attack on Titan আমাদের স্বাধীনতার মূল্য এবং
+মানুষের সংগ্রামের বাস্তবতা শেখায়।
+</p>
+
+<p class="mt-3 text-gray-300">
+<b>English:</b> Attack on Titan shows the value of freedom
+and the harsh reality of war and survival.
+</p>
+
+</div>
+</section>
+
+<!-- One Piece -->
+<section class="py-16 px-6 md:px-20 fade-up">
+<div class="bg-gray-900 p-8 rounded-2xl shadow-xl hover:scale-105 transition">
+
+<h2 class="text-3xl text-blue-400 font-bold mb-4">
+One Piece
+</h2>
+
+<p class="text-lg">
+<b>বাংলা:</b> One Piece আমাদের শেখায় বন্ধুত্ব,
+বিশ্বাস এবং নিজের স্বপ্নের জন্য লড়াই করার গুরুত্ব।
+</p>
+
+<p class="mt-3 text-gray-300">
+<b>English:</b> One Piece teaches the importance of friendship,
+loyalty, and chasing your dreams.
+</p>
+
+</div>
+</section>
+
+<!-- Demon Slayer -->
+<section class="py-16 px-6 md:px-20 fade-up">
+<div class="bg-gray-900 p-8 rounded-2xl shadow-xl hover:scale-105 transition">
+
+<h2 class="text-3xl text-green-400 font-bold mb-4">
+Demon Slayer
+</h2>
+
+<p class="text-lg">
+<b>বাংলা:</b> Demon Slayer আমাদের পরিবারকে ভালোবাসা,
+ধৈর্য এবং সাহসের শক্তি শেখায়।
+</p>
+
+<p class="mt-3 text-gray-300">
+<b>English:</b> Demon Slayer teaches compassion,
+family love and the strength of perseverance.
+</p>
+
+</div>
+</section>
+
+<!-- My Hero Academia -->
+<section class="py-16 px-6 md:px-20 fade-up">
+<div class="bg-gray-900 p-8 rounded-2xl shadow-xl hover:scale-105 transition">
+
+<h2 class="text-3xl text-purple-400 font-bold mb-4">
+My Hero Academia
+</h2>
+
+<p class="text-lg">
+<b>বাংলা:</b> My Hero Academia শেখায় যে একজন সত্যিকারের হিরো
+মানুষকে সাহায্য করে এবং কখনো হাল ছাড়ে না।
+</p>
+
+<p class="mt-3 text-gray-300">
+<b>English:</b> My Hero Academia teaches that a true hero
+protects others and never gives up.
+</p>
+
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="py-20 px-6">
+
+<h1 class="text-center text-5xl font-bold text-orange-400 mb-16 fade">
+Most Famous Anime Dialogues
+<br>
+<span class="text-lg text-gray-300">সবচেয়ে জনপ্রিয় এনিমে ডায়লগ</span>
+</h1>
+
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-20 pl-[100px]">
+
+<!-- Naruto -->
+<div class="card fade">
+<h2 class="text-2xl text-yellow-400 font-bold mb-4">Naruto Uzumaki</h2>
+<p class="italic text-lg">"I never go back on my word."</p>
+<p class="text-gray-300 mt-3">বাংলা: আমি কখনো আমার কথা থেকে পিছিয়ে যাই না।</p>
+</div>
+
+<!-- Itachi -->
+<div class="card fade">
+<h2 class="text-2xl text-red-400 font-bold mb-4">Itachi Uchiha</h2>
+<p class="italic text-lg">"People live bound by what they accept as correct."</p>
+<p class="text-gray-300 mt-3">বাংলা: মানুষ সেই সত্যের মধ্যে বাঁচে যেটাকে তারা সঠিক মনে করে।</p>
+</div>
+
+<!-- Madara -->
+<div class="card fade">
+<h2 class="text-2xl text-purple-400 font-bold mb-4">Madara Uchiha</h2>
+<p class="italic text-lg">"Wake up to reality."</p>
+<p class="text-gray-300 mt-3">বাংলা: বাস্তবতাকে মেনে নাও।</p>
+</div>
+
+<!-- Kakashi -->
+<div class="card fade">
+<h2 class="text-2xl text-green-400 font-bold mb-4">Kakashi Hatake</h2>
+<p class="italic text-lg">"Those who abandon friends are worse than scum."</p>
+<p class="text-gray-300 mt-3">বাংলা: যারা বন্ধুদের ছেড়ে যায় তারা সবচেয়ে খারাপ।</p>
+</div>
+
+<!-- Obito -->
+<div class="card fade">
+<h2 class="text-2xl text-orange-400 font-bold mb-4">Obito Uchiha</h2>
+<p class="italic text-lg">"Where there is light, there will always be shadows."</p>
+<p class="text-gray-300 mt-3">বাংলা: যেখানে আলো আছে সেখানে ছায়াও থাকবে।</p>
+</div>
+
+<!-- Killer B -->
+<div class="card fade">
+<h2 class="text-2xl text-pink-400 font-bold mb-4">Killer B</h2>
+<p class="italic text-lg">"Fool ya fool!"</p>
+<p class="text-gray-300 mt-3">বাংলা: বোকা, একদম বোকা!</p>
+</div>
+
+<!-- Luffy -->
+<div class="card fade">
+<h2 class="text-2xl text-blue-400 font-bold mb-4">Monkey D. Luffy</h2>
+<p class="italic text-lg">"I'm going to be King of the Pirates!"</p>
+<p class="text-gray-300 mt-3">বাংলা: আমি হবো পাইরেটদের রাজা!</p>
+</div>
+
+<!-- Levi -->
+<div class="card fade">
+<h2 class="text-2xl text-gray-300 font-bold mb-4">Levi Ackerman</h2>
+<p class="italic text-lg">"Give up on your dreams and face reality."</p>
+<p class="text-gray-300 mt-3">বাংলা: কখনো কখনো স্বপ্ন ছেড়ে বাস্তবতাকে মেনে নিতে হয়।</p>
+</div>
+
+<!-- Eren -->
+<div class="card fade">
+<h2 class="text-2xl text-green-400 font-bold mb-4">Eren Yeager</h2>
+<p class="italic text-lg">"If someone tries to take my freedom..."</p>
+<p class="text-gray-300 mt-3">বাংলা: কেউ যদি আমার স্বাধীনতা নিতে চায়, আমি তার স্বাধীনতা কেড়ে নেব</p>
+</div>
+
+<!-- Light -->
+<div class="card fade">
+<h2 class="text-2xl text-red-400 font-bold mb-4">Light Yagami</h2>
+<p class="italic text-lg">"I will become the god of the new world."</p>
+<p class="text-gray-300 mt-3">বাংলা: আমি নতুন বিশ্বের ঈশ্বর হয়ে উঠব।</p>
+</div>
+
+<!-- Gojo -->
+<div class="card fade">
+<h2 class="text-2xl text-cyan-400 font-bold mb-4">Satoru Gojo</h2>
+<p class="italic text-lg">"Throughout heaven and earth, I alone am the honored one."</p>
+<p class="text-gray-300 mt-3">বাংলা: স্বর্গ ও পৃথিবীর মধ্যে আমিই একমাত্র সম্মানিত।</p>
+</div>
+
+<!-- Goku -->
+<div class="card fade">
+<h2 class="text-2xl text-orange-400 font-bold mb-4">Goku</h2>
+<p class="italic text-lg">"I am the hope of the universe."</p>
+<p class="text-gray-300 mt-3">বাংলা: আমি এই মহাবিশ্বের আশা।</p>
+</div>
+
+<!-- Zoro -->
+<div class="card fade">
+<h2 class="text-2xl text-green-500 font-bold mb-4">Roronoa Zoro</h2>
+<p class="italic text-lg">"When I decided to follow this dream..."</p>
+<p class="text-gray-300 mt-3">বাংলা: স্বপ্নের জন্য আমি জীবন বাজি রেখেছি।</p>
+</div>
+
+<!-- Kaneki -->
+<div class="card fade">
+<h2 class="text-2xl text-purple-400 font-bold mb-4">Ken Kaneki</h2>
+<p class="italic text-lg">"It's not the world that's messed up."</p>
+<p class="text-gray-300 mt-3">বাংলা: পৃথিবী খারাপ নয়, মানুষেরাই খারাপ।</p>
+</div>
+
+<!-- Aizen -->
+<div class="card fade">
+<h2 class="text-2xl text-blue-400 font-bold mb-4">Aizen Sosuke</h2>
+<p class="italic text-lg">"Admiration is the emotion farthest from understanding."</p>
+<p class="text-gray-300 mt-3">বাংলা: প্রশংসা বোঝাপড়া থেকে অনেক দূরে।</p>
+</div>
+
+<!-- Tanjiro -->
+<div class="card fade">
+<h2 class="text-2xl text-pink-400 font-bold mb-4">Tanjiro Kamado</h2>
+<p class="italic text-lg">"Keep getting back up."</p>
+<p class="text-gray-300 mt-3">বাংলা: যতবার পড়বে ততবার উঠে দাঁড়াও।</p>
+</div>
+
+<!-- Edward -->
+<div class="card fade">
+<h2 class="text-2xl text-yellow-400 font-bold mb-4">Edward Elric</h2>
+<p class="italic text-lg">"A lesson without pain is meaningless."</p>
+<p class="text-gray-300 mt-3">বাংলা: কষ্ট ছাড়া শিক্ষা নেই।</p>
+</div>
+
+<!-- L -->
+<div class="card fade">
+<h2 class="text-2xl text-gray-300 font-bold mb-4">L Lawliet</h2>
+<p class="italic text-lg">"The answers are simple."</p>
+<p class="text-gray-300 mt-3">বাংলা: কখনো উত্তর খুব সহজ হয়।</p>
+</div>
+
+</div>
+</section>
+
+</body>
+</html>

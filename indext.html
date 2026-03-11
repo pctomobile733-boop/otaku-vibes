@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Anime Universe</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .hero {
+      height: 90vh;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      transition: 0.4s;
+    }
+  </style>
+
+</head>
+
+<body class="bg-gradient-to-r from-black via-purple-900 px-[40px] py-[10px] to-black text-white">
+
+
+
+  <section class=" text-white p-6">
+
+    <div class="flex flex-col items-center gap-6 lg:flex-row lg:justify-between lg:items-center">
+
+      <!-- Logo / Title -->
+
+      <div class="text-center lg:text-left">
+
+        <a href="https://youtube.com/@otakuvibes-z1y?si=cmnFJRez-7zZsveK" target="_blank">
+          <h1 class="logo-font text-3xl lg:text-4xl animate-neon">
+            Otaku <span class="text-blue-400">Vibes</span>
+          </h1>
+        </a>
+
+      </div>
+
+      <!-- Navbar -->
+
+      <nav class="flex flex-wrap justify-center gap-5 text-[15px] font-semibold">
+
+        <a href="indext.html" class="nav-link">Home</a>
+        <a href="anime.html" class="nav-link">Anime List</a>
+        <a href="details.html" class="nav-link">Life Lesson</a>
+        <a href="ani.html" class="nav-link">Animation</a>
+        <a href="fd.html" class="nav-link">Anime Lover</a>
+        <a href="move.html" class="nav-link">Movie List</a>
+
+      </nav>
+
+    </div>
+
+  </section>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Noto+Sans+JP:wght@900&display=swap');
+
+    /* Navbar */
+
+    .nav-link {
+
+      position: relative;
+      color: #ffffff;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #f472b6;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 3px;
+      bottom: -4px;
+      left: 0;
+      background: linear-gradient(90deg, #f472b6, #818cf8, #4dd2ff);
+      border-radius: 2px;
+      transition: 0.4s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+      animation: glow-underline 1s infinite alternate;
+    }
+
+    @keyframes glow-underline {
+      0% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+
+      50% {
+        box-shadow: 0 0 10px #f472b6, 0 0 20px #4dd2ff;
+      }
+
+      100% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+    }
+
+    /* Fonts */
+
+    .otaku-font {
+      font-family: 'Bungee', cursive;
+    }
+
+    /* Neon animation */
+
+    @keyframes neon-glow {
+      0% {
+        text-shadow: 0 0 5px #4dd2ff, 0 0 10px #4dd2ff, 0 0 20px #818cf8;
+      }
+
+      50% {
+        text-shadow: 0 0 15px #f472b6, 0 0 30px #f472b6, 0 0 60px #db2777;
+      }
+
+      100% {
+        text-shadow: 0 0 5px #4dd2ff, 0 0 10px #4dd2ff, 0 0 20px #818cf8;
+      }
+    }
+
+    .animate-neon-glow {
+      animation: neon-glow 3s ease-in-out infinite alternate;
+    }
+
+    /* Floating */
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    section h1 {
+      animation: float 4s ease-in-out infinite;
+    }
+
+
+  /* otaku vibes */
+  .otaku{
+    color: white;
+  }
+
+    .otaku:hover {
+      color: #f472b6;
+    }
+
+    .otaku::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 3px;
+      bottom: -4px;
+      left: 0;
+      background: linear-gradient(90deg, #f472b6, #818cf8, #4dd2ff);
+      border-radius: 2px;
+      transition: 0.4s;
+    }
+
+    .otaku:hover::after {
+      width: 100%;
+      animation: otaku 1s infinite alternate;
+    }
+
+    @keyframes otaku {
+      0% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+
+      50% {
+        box-shadow: 0 0 10px #f472b6, 0 0 20px #4dd2ff;
+      }
+
+      100% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+    }
+
+    /* otaku vibes*/
+
+  </style>
+
+
+
+
+
+
+
+  <div class="flex justify-center ">
+
+    <h1 class="otaku-font text-[44px] pt-[60px] text-white tracking-tighter animate-neon-glow cursor-default">
+      Fahim <span class="text-blue-400 text-center">Ahmed</span>
+    </h1>
+  </div>
+
+  <a href="https://youtube.com/@otakuvibes-z1y?si=cmnFJRez-7zZsveK" target="_blank"><div class="flex items-center justify-center">
+    <h2 class="otaku relative top-[30px] sm:text-[68px] font-semibold text-[35px] text-center">OTAKU VIBES
+      YOUTUB LINK</h2>
+  </div></a>
+
+
+
+
+
+
+  </section>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Noto+Sans+JP:wght@900&display=swap');
+
+    /* Navbar */
+    .nav-link {
+
+      position: relative;
+      color: #ffffff;
+      font-size: 1.2rem;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: #f472b6;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 3px;
+      bottom: -4px;
+      left: 0;
+      background: linear-gradient(90deg, #f472b6, #818cf8, #4dd2ff);
+      border-radius: 2px;
+      transition: width 0.4s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+      animation: glow-underline 1s infinite alternate;
+    }
+
+    @keyframes glow-underline {
+      0% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+
+      50% {
+        box-shadow: 0 0 10px #f472b6, 0 0 20px #4dd2ff;
+      }
+
+      100% {
+        box-shadow: 0 0 5px #f472b6, 0 0 10px #818cf8;
+      }
+    }
+
+    /* Fonts */
+    .otaku-font {
+      font-family: 'Bungee', cursive;
+    }
+
+    .jp-text {
+
+      opacity: 0.08;
+      position: absolute;
+      z-index: -1;
+      font-size: 8rem;
+      white-space: nowrap;
+    }
+
+    /* Neon Glow Animation for H1 (different style) */
+    @keyframes neon-glow {
+      0% {
+        text-shadow: 0 0 5px #4dd2ff, 0 0 10px #4dd2ff, 0 0 20px #818cf8;
+        color: #ffffff;
+      }
+
+      50% {
+        text-shadow: 0 0 15px #f472b6, 0 0 30px #f472b6, 0 0 60px #db2777;
+        color: #f0f0f0;
+      }
+
+      100% {
+        text-shadow: 0 0 5px #4dd2ff, 0 0 10px #4dd2ff, 0 0 20px #818cf8;
+        color: #ffffff;
+      }
+    }
+
+    .animate-neon-glow {
+      animation: neon-glow 3s ease-in-out infinite alternate;
+    }
+
+    /* Floating Animation for H1 Subtle */
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    section h1 {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      section {
+        flex-direction: column;
+        gap: 6;
+        justify-center items-center;
+      }
+
+      .jp-text {
+        font-size: 5rem;
+      }
+
+      h1 {
+        font-size: 4rem;
+        text-align: center;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-center gap-4;
+        margin-bottom: 6;
+      }
+    }
+  </style>
+
+
+
+
+  </div>
+  <!-- fahim -->
+
+  <!-- fahim -->
+  <section class="hero flex flex-col justify-center items-center text-center mx-6">
+
+    <h1 class="text-7xl font-extrabold mb-6 animate-bounce hidden md:flex">
+
+      Welcome To Anime Universe
+
+    </h1>
+
+    <p class="max-w-3xl text-xl text-gray-300 mb-8">
+
+      Explore the best anime series, characters and genres.
+      Discover action, romance, adventure and fantasy anime.
+
+    </p>
+
+    <a href="anime.html" class="bg-pink-600 hover:bg-pink-700 px-10 py-[10px] text-xl rounded-full">
+
+      Explore Anime
+
+    </a>
+
+  </section>
+
+  <!-- Feature Section -->
+
+  <section class="grid md:grid-cols-3 gap-10 p-12">
+
+    <div class="card bg-white/10 p-10 rounded-xl backdrop-blur-lg">
+
+      <h2 class="text-3xl mb-4">Action Anime</h2>
+
+      <p>Epic battles and powerful heroes.</p>
+
+    </div>
+
+    <div class="card bg-white/10 p-10 rounded-xl backdrop-blur-lg">
+
+      <h2 class="text-3xl mb-4">Romance Anime</h2>
+
+      <p>Heart touching stories.</p>
+
+    </div>
+
+    <div class="card bg-white/10 p-10 rounded-xl backdrop-blur-lg">
+
+      <h2 class="text-3xl mb-4">Adventure Anime</h2>
+
+      <p>Journey through fantasy worlds.</p>
+
+    </div>
+
+  </section>
+<script src="main.js"></script>
+  </div>
+
+</html>
